@@ -1,0 +1,32 @@
+{
+  "Profiles": [
+    {
+      "Name": "Quick Terminal (O(1) Hotkey)",
+      "Guid": "01001C40-7E24-4242-8000-000000000001",
+      "Tags": [
+        "quick-terminal",
+        "o1-hotkey"
+      ],
+      "Has Hotkey": true,
+      "HotKey Activated By Modifier": false,
+      "HotKey Modifier Activation": 0,
+      "HotKey Key Code": 41,
+      "HotKey Modifier Flags": 262144,
+      "HotKey Characters": ";",
+      "HotKey Characters Ignoring Modifiers": ";",
+      "HotKey Alternate Shortcuts": [],
+      "HotKey Window Animates": false,
+      "HotKey Window AutoHides": true,
+      "HotKey Window Floats": true,
+      "HotKey Window Reopens On Activation": false,
+      "HotKey Window Dock Click Action": 0,
+      "Window Type": 2,
+      "Rows": 28,
+      "Columns": 120,
+      "Space": -1,
+      "Screen": -2,
+      "Open Toolbelt": false,
+      "Prevent Opening in a Tab": true
+    }
+  ]
+}
