@@ -1,0 +1,6 @@
+{"version": 7,
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "terminal_o1",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

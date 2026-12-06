@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: MIT
+name = "terminal_o1"
+version = "0.2.0"
+defaultTargets = ["TerminalO1"]
+
+[[lean_lib]]
+name = "TerminalO1"

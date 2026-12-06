@@ -1,15 +1,19 @@
 # SPDX-License-Identifier: MIT
 
-.PHONY: all test clean
+.PHONY: all z3 lean test clean
 
 all: test
 
-test:
-	@test -f LICENSE
-	@test -f .gitignore
-	@test -f .gitattributes
-	@test -f lean-toolchain
-	@echo "[PASS] Repository governance and build scaffold verified."
+z3:
+	z3 formal/verify_o1.smt2
+	python3 formal/verify_z3.py
+
+lean:
+	lake --dir formal build
+
+test: z3
+	@cmp -s lean-toolchain formal/lean-toolchain
+	@echo "[PASS] Formal Z3 specifications and Lean toolchain parity verified."
 
 clean:
 	rm -rf bin/ build/ formal/.lake/
