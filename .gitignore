@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MIT
+
+# User-local untracked action list (intentionally excluded from git tracking)
+USER_TODOs.md
+
+# Build, local LaunchAgent, & tool artifacts
+bin/
+build/
+backends/wezterm/com.user.terminal-o1.wezterm.plist
+formal/.lake/
+*.dSYM/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: MIT
+
+# Default: normalize text files to LF line endings on checkout and commit
+* text=auto eol=lf
+
+# Explicit text formats and GitHub Linguist classification
+*.m        text eol=lf linguist-language=Objective-C
+*.lean     text eol=lf linguist-language=Lean
+*.lua      text eol=lf linguist-language=Lua
+*.py       text eol=lf linguist-language=Python
+*.smt2     text eol=lf
+*.json     text eol=lf
+*.plist    text eol=lf
+*.template text eol=lf
+*.toml     text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.md       text eol=lf
+*.txt      text eol=lf
+Makefile   text eol=lf

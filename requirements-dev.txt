@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: MIT
+z3-solver>=4.13.0
