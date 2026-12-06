@@ -44,9 +44,9 @@ z3:
 lean:
 	lake --dir formal build
 
-test: build probe z3
+test: build
 	./$(DAEMON_BIN) --self-test
-	plutil -lint backends/wezterm/launchagent.plist.template
+	python3 scripts/test_suite.py
 
 install-wezterm: build
 	mkdir -p "$(INSTALL_BIN_DIR)"
